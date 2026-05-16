@@ -1,0 +1,10 @@
+{
+  "name": "kahan-portfolio-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static SOC analyst portfolio website for Kahan Prajapati.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED"
+}
